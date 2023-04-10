@@ -14,7 +14,7 @@ Recap of git basics, gradle setup and what needs to be committed, done to create
 - In the project Everything from the gradle folder and down should be committed to the repo.
 Exclude: build and "." folders. 
 
-- Needed to exclude some files in the .gitignore files and trained on useful git commands. Encountered the PAT issue and resolved it with help from this article:
+- Needed to exclude some files in the .gitignore files and trained on useful git commands. Encountered the PAT issue and resolved it with help from the links below
 
 - Minor sync issue with IntelliJ on Git, restart fixed it.
 
