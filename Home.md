@@ -14,7 +14,28 @@ Recap of git basics, gradle setup and what needs to be committed, done to create
 - In the project Everything from the gradle folder and down should be committed to the repo.
 Exclude: build and "." folders. 
 
-- Needed to exclude some files in the .gitignore files and trained on useful git commands. Encountered the PAT issue and resolved it with help from the links below
+### Configuration issue
+[main (root-commit) XCVCCX] adding all gradle structure
+ Committer: XXXX XXXXX
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+### Git commands
+- Needed to exclude some files in the .gitignore files and trained on useful git commands:
+Git: init, add, commit, push, rm -f "filename" to remove from staging etc. 
+ Encountered the PAT issue and resolved it with help from the links below
+
+Added remote repo: git remote add origin https://github.com/enfl333/Sandbox.git
+git push -u origin main
 
 - Minor sync issue with IntelliJ on Git, restart fixed it.
 
